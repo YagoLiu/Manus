@@ -1,4 +1,3 @@
-import { div } from 'framer-motion/client';
 import React from 'react';
 
 interface ChatMessageProps {
@@ -27,8 +26,8 @@ const ChatMessage: React.FC<ChatMessageProps> = ({ type, content }) => {
             xmlns="http://www.w3.org/2000/svg"
             className="w-6 h-6"
           >
-            <g clip-path="url(#clip0_6115_92550)">
-              <g clip-path="url(#clip1_6115_92550)">
+            <g clipPath="url(#clip0_6115_92550)">
+              <g clipPath="url(#clip1_6115_92550)">
                 <path
                   d="M17.6335 22.5843C19.2956 21.5297 20.4448 15.874 20.192 14.1899C20.192 14.1899 19.9286 13.2857 19.2857 13.2857C18.6429 13.2857 18.3754 13.963 18.3754 13.963C18.3754 13.963 17.278 18.0192 16.2857 18.4766C15.2934 18.934 14.3312 18.4766 14.3312 18.4766C15.0597 21.2397 15.9713 23.6388 17.6335 22.5843Z"
                   fill="var(--logo-color)"
@@ -41,30 +40,30 @@ const ChatMessage: React.FC<ChatMessageProps> = ({ type, content }) => {
                 <path
                   d="M7.71498 12.0001C8.30182 11.4302 10.0059 10.9969 11.7867 11.7858C13.5676 12.5746 13.8721 15.2062 13.1206 16.0674C12.3692 16.9286 10.7152 16.0674 10.7152 16.0674"
                   stroke="var(--logo-color)"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="1.71429"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth="1.71429"
                 ></path>
                 <path
                   d="M6.43004 5.1428C5.79407 4.42578 5.14453 4.07134 4.50157 3.75595"
                   stroke="var(--logo-color)"
-                  stroke-linecap="round"
-                  stroke-miterlimit="10"
-                  stroke-width="1.71429"
+                  strokeLinecap="round"
+                  strokeMiterlimit="10"
+                  strokeWidth="1.71429"
                 ></path>
                 <path
                   d="M9.12714 3.9793C9.00084 3.21423 8.78655 2.57138 8.57227 1.71423"
                   stroke="var(--logo-color)"
-                  stroke-linecap="round"
-                  stroke-miterlimit="10"
-                  stroke-width="1.71429"
+                  strokeLinecap="round"
+                  strokeMiterlimit="10"
+                  strokeWidth="1.71429"
                 ></path>
                 <path
                   d="M12.0007 4.49997C12.1175 3.60306 12.4293 2.78568 12.8193 2.14282"
                   stroke="var(--logo-color)"
-                  stroke-linecap="round"
-                  stroke-miterlimit="10"
-                  stroke-width="1.71429"
+                  strokeLinecap="round"
+                  strokeMiterlimit="10"
+                  strokeWidth="1.71429"
                 ></path>
                 <mask
                   height="21.89"
